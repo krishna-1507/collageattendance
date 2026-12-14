@@ -24,3 +24,7 @@ def square(a):
     return a * a
 
 print("Square:", square(5))
+def power(a, b):
+    return a ** b
+
+print("Power:", power(2, 3))
